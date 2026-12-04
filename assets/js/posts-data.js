@@ -2,6 +2,13 @@
 // file 相对于站点根目录；tags 为字符串数组；summary 为卡片摘要
 window.POSTS = [
   {
+    "file": "posts/efs-exploit.html",
+    "title": "searchsploit 加一个 Python 脚本：复现 Easy File Sharing 远程溢出（EDB-39009）",
+    "date": "2026-12-04",
+    "tags": ["网络安全", "渗透实验", "漏洞利用", "原创"],
+    "summary": "在 Windows 靶机上装 Easy File Sharing Web Server 6.9，用 nmap 认出服务和版本、searchsploit 找到 39009.py，一条命令让靶机弹出计算器。含 SEH 覆盖原理、python2 与端口三个实战坑。"
+  },
+  {
     "file": "posts/zoomeye-subdomain.html",
     "title": "ZoomEye 空间测绘与子域名收集实操",
     "date": "2026-11-02",
